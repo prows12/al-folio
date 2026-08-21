@@ -1,0 +1,15 @@
+{
+  "start": 27,
+  "end": 29,
+  "instruction": "[27～29] 다음 글을 읽고 물음에 답하시오.",
+  "domain": "화법",
+  "section": "공통",
+  "question_count": 3,
+  "answers": {
+    "28": "⑤",
+    "29": "⑤",
+    "27": "③"
+  },
+  "explanation_source": "EBSi · 2010학년도 대학수학능력시험 언어 홀수형",
+  "explanation_count": 3
+}

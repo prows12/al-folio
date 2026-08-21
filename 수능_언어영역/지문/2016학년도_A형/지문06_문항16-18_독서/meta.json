@@ -1,0 +1,15 @@
+{
+  "start": 16,
+  "end": 18,
+  "instruction": "[16～18] 다음 글을 읽고 물음에 답하시오.",
+  "domain": "독서",
+  "section": "공통",
+  "question_count": 3,
+  "answers": {
+    "16": "⑤",
+    "17": "②",
+    "18": "④"
+  },
+  "explanation_source": "EBSi · 2016학년도 대학수학능력시험 국어A형 홀수형",
+  "explanation_count": 3
+}

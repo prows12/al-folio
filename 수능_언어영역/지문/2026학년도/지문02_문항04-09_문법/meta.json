@@ -1,0 +1,18 @@
+{
+  "start": 4,
+  "end": 9,
+  "instruction": "[4～9] 다음 글을 읽고 물음에 답하시오.",
+  "domain": "문법",
+  "section": "공통",
+  "question_count": 6,
+  "answers": {
+    "4": "①",
+    "5": "④",
+    "6": "②",
+    "7": "⑤",
+    "8": "③",
+    "9": "⑤"
+  },
+  "explanation_source": "EBSi · 2026학년도 대학수학능력시험 화법과 작문 홀수형",
+  "explanation_count": 6
+}

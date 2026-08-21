@@ -1,0 +1,16 @@
+{
+  "start": 4,
+  "end": 7,
+  "instruction": "[4～7] 다음 글을 읽고 물음에 답하시오.",
+  "domain": "독서",
+  "section": "공통",
+  "question_count": 4,
+  "answers": {
+    "4": "⑤",
+    "5": "③",
+    "6": "②",
+    "7": "②"
+  },
+  "explanation_source": "EBSi · 2024학년도 대학수학능력시험 화법과 작문 홀수형",
+  "explanation_count": 4
+}

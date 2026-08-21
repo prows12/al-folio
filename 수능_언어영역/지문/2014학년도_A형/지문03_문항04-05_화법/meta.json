@@ -1,0 +1,14 @@
+{
+  "start": 4,
+  "end": 5,
+  "instruction": "[4~5] 다음은 학생이 수업 시간에 한 발표이다. 물음에 답하시오.",
+  "domain": "화법",
+  "section": "공통",
+  "question_count": 2,
+  "answers": {
+    "4": "④",
+    "5": "①"
+  },
+  "explanation_source": "EBSi · 2014학년도 대학수학능력시험 국어A형 홀수형",
+  "explanation_count": 2
+}

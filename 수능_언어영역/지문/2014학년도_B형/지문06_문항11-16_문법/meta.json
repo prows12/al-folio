@@ -1,0 +1,18 @@
+{
+  "start": 11,
+  "end": 16,
+  "instruction": "(개별 문항)",
+  "domain": "문법",
+  "section": "공통",
+  "question_count": 6,
+  "answers": {
+    "11": "②",
+    "12": "①",
+    "13": "②",
+    "14": "⑤",
+    "15": "③",
+    "16": "③"
+  },
+  "explanation_source": "EBSi · 2014학년도 대학수학능력시험 국어B형 홀수형",
+  "explanation_count": 6
+}

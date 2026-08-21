@@ -1,0 +1,16 @@
+{
+  "start": 38,
+  "end": 41,
+  "instruction": "[38～41] 다음 글을 읽고 물음에 답하시오.",
+  "domain": "독서",
+  "section": "공통",
+  "question_count": 4,
+  "answers": {
+    "38": "④",
+    "39": "③",
+    "40": "①",
+    "41": "②"
+  },
+  "explanation_source": "EBSi · 2010학년도 대학수학능력시험 언어 홀수형",
+  "explanation_count": 4
+}

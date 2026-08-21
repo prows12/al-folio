@@ -1,0 +1,15 @@
+{
+  "start": 40,
+  "end": 42,
+  "instruction": "(개별 문항)",
+  "domain": "기타",
+  "section": "공통",
+  "question_count": 3,
+  "answers": {
+    "40": "④",
+    "41": "⑤",
+    "42": "④"
+  },
+  "explanation_source": "EBSi · 2009학년도 대학수학능력시험 언어 홀수형",
+  "explanation_count": 3
+}

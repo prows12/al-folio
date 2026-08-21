@@ -1,0 +1,16 @@
+{
+  "start": 57,
+  "end": 60,
+  "instruction": "[57∼60] 다음글을읽고물음에답하시오.",
+  "domain": "기타",
+  "section": "공통",
+  "question_count": 4,
+  "answers": {
+    "57": "③",
+    "58": "⑤",
+    "59": "⑤",
+    "60": "②"
+  },
+  "explanation_count": 4,
+  "explanation_source": "savetest · 2003년 대학수학능력시험,수능 문제지,정답&해설,시험지 | 시험지 저장 창고 / 2003년 대학수학능력시험,수능 국어 정답&amp;해설.pdf"
+}

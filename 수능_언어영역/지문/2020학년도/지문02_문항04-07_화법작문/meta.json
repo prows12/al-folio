@@ -1,0 +1,16 @@
+{
+  "start": 4,
+  "end": 7,
+  "instruction": "[4～7] (가)는 토론의 일부이고, (나)는 청중으로 참여한 학생이 ‘토론 후 과제’에 따라 쓴 초고이다. 물음에 답하시오.",
+  "domain": "화법작문",
+  "section": "공통",
+  "question_count": 4,
+  "answers": {
+    "4": "⑤",
+    "5": "②",
+    "6": "②",
+    "7": "④"
+  },
+  "explanation_source": "EBSi · 2020학년도 대학수학능력시험 국어 홀수형",
+  "explanation_count": 4
+}

@@ -1,0 +1,17 @@
+{
+  "start": 28,
+  "end": 32,
+  "instruction": "[28~32] 다음 글을 읽고 물음에 답하시오.",
+  "domain": "문학",
+  "section": "공통",
+  "question_count": 5,
+  "answers": {
+    "28": "⑤",
+    "29": "①",
+    "30": "⑤",
+    "31": "③",
+    "32": "④"
+  },
+  "explanation_source": "EBSi · 2007학년도 대학수학능력시험 언어 홀수형",
+  "explanation_count": 5
+}

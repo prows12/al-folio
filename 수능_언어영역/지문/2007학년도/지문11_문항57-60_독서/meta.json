@@ -1,0 +1,16 @@
+{
+  "start": 57,
+  "end": 60,
+  "instruction": "[57~60] 다음 글을 읽고 물음에 답하시오.",
+  "domain": "독서",
+  "section": "공통",
+  "question_count": 4,
+  "answers": {
+    "57": "②",
+    "58": "③",
+    "59": "②",
+    "60": "③"
+  },
+  "explanation_source": "EBSi · 2007학년도 대학수학능력시험 언어 홀수형",
+  "explanation_count": 4
+}

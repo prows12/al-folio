@@ -1,0 +1,16 @@
+{
+  "start": 43,
+  "end": 46,
+  "instruction": "[43～46] 다음 글을 읽고 물음에 답하시오.",
+  "domain": "문학",
+  "section": "공통",
+  "question_count": 4,
+  "answers": {
+    "43": "③",
+    "44": "④",
+    "45": "④",
+    "46": "①"
+  },
+  "explanation_source": "EBSi · 2012학년도 대학수학능력시험 언어 홀수형",
+  "explanation_count": 4
+}

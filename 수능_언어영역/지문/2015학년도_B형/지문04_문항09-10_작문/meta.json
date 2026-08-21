@@ -1,0 +1,14 @@
+{
+  "start": 9,
+  "end": 10,
+  "instruction": "[9～10] 다음을 읽고 물음에 답하시오.",
+  "domain": "작문",
+  "section": "공통",
+  "question_count": 2,
+  "answers": {
+    "9": "⑤",
+    "10": "④"
+  },
+  "explanation_source": "EBSi · 2015학년도 대학수학능력시험 국어B형 홀수형",
+  "explanation_count": 2
+}

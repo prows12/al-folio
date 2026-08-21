@@ -1,0 +1,14 @@
+{
+  "start": 6,
+  "end": 7,
+  "instruction": "[6~7] (보기 1>은 '생태 관광의 문제점과 개선 방안'을 주제로 논설문을 쓰기 위해 수집한 자료이고, (보기 2>는 개요의 초고이다. 물음에 답하시오.",
+  "domain": "작문",
+  "section": "공통",
+  "question_count": 2,
+  "answers": {
+    "6": "③",
+    "7": "④"
+  },
+  "explanation_source": "EBSi · 2014학년도 대학수학능력시험 국어B형 홀수형",
+  "explanation_count": 2
+}

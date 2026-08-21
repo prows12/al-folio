@@ -1,0 +1,16 @@
+{
+  "start": 37,
+  "end": 40,
+  "instruction": "[37~40] 다음 글을 읽고 물음에 답하시오.",
+  "domain": "문학",
+  "section": "공통",
+  "question_count": 4,
+  "answers": {
+    "37": "④",
+    "38": "④",
+    "39": "⑤",
+    "40": "⑤"
+  },
+  "explanation_source": "EBSi · 2007학년도 대학수학능력시험 언어 홀수형",
+  "explanation_count": 4
+}

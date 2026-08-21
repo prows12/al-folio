@@ -1,0 +1,18 @@
+{
+  "start": 11,
+  "end": 16,
+  "instruction": "(개별 문항)",
+  "domain": "기타",
+  "section": "공통",
+  "question_count": 6,
+  "answers": {
+    "12": "④",
+    "13": "⑤",
+    "14": "②",
+    "15": "②",
+    "16": "②",
+    "11": "⑤"
+  },
+  "explanation_source": "EBSi · 2016학년도 대학수학능력시험 국어B형 홀수형",
+  "explanation_count": 6
+}

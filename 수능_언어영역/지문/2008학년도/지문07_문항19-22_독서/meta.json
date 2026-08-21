@@ -1,0 +1,16 @@
+{
+  "start": 19,
+  "end": 22,
+  "instruction": "[19~22] 다음 글을 읽고 물음에 답하시오.",
+  "domain": "독서",
+  "section": "공통",
+  "question_count": 4,
+  "answers": {
+    "19": "④",
+    "20": "⑤",
+    "21": "④",
+    "22": "①"
+  },
+  "explanation_source": "EBSi · 2008학년도 대학수학능력시험 언어 홀수형",
+  "explanation_count": 4
+}

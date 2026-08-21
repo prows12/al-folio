@@ -1,0 +1,17 @@
+{
+  "start": 38,
+  "end": 42,
+  "instruction": "[38～42] 다음 글을 읽고 물음에 답하시오.",
+  "domain": "문학",
+  "section": "공통",
+  "question_count": 5,
+  "answers": {
+    "38": "⑤",
+    "39": "⑤",
+    "40": "⑤",
+    "41": "③",
+    "42": "③"
+  },
+  "explanation_source": "EBSi · 2021학년도 대학수학능력시험_12.3 시행 국어 홀수형",
+  "explanation_count": 5
+}

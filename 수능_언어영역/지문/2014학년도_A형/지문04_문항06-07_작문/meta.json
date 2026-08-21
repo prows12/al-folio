@@ -1,0 +1,14 @@
+{
+  "start": 6,
+  "end": 7,
+  "instruction": "[6~7] 다음은 학생이 쓴 초고이다. 물음에 답하시오.",
+  "domain": "작문",
+  "section": "공통",
+  "question_count": 2,
+  "answers": {
+    "6": "①",
+    "7": "③"
+  },
+  "explanation_source": "EBSi · 2014학년도 대학수학능력시험 국어A형 홀수형",
+  "explanation_count": 2
+}

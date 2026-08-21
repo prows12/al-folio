@@ -1,0 +1,11 @@
+{
+  "start": 5,
+  "end": 6,
+  "instruction": "[5-6] 방송 토론 내용을 잘 듣고, 5번과 6번의 두 물음에 답하",
+  "domain": "화법",
+  "section": "공통",
+  "question_count": 2,
+  "answers": {},
+  "explanation_count": 2,
+  "explanation_source": "savetest · 1998년 대학수학능력시험,수능 문제지,정답&해설,시험지 | 시험지 저장 창고 / 1998년 대학수학능력시험,수능 국어 정답&amp;해설.pdf"
+}

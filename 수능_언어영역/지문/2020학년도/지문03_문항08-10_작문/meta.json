@@ -1,0 +1,15 @@
+{
+  "start": 8,
+  "end": 10,
+  "instruction": "[8～10] (가)는 학교 신문에 실을 글을 쓰기 위해 학생이 작성한 메모이고, (나)는 이에 따라 쓴 초고이다. 물음에 답하시오.",
+  "domain": "작문",
+  "section": "공통",
+  "question_count": 3,
+  "answers": {
+    "8": "③",
+    "9": "④",
+    "10": "①"
+  },
+  "explanation_source": "EBSi · 2020학년도 대학수학능력시험 국어 홀수형",
+  "explanation_count": 3
+}

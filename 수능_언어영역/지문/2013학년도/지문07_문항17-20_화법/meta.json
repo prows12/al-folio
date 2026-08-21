@@ -1,0 +1,16 @@
+{
+  "start": 17,
+  "end": 20,
+  "instruction": "[17～20] 다음 글을 읽고 물음에 답하시오.",
+  "domain": "화법",
+  "section": "공통",
+  "question_count": 4,
+  "answers": {
+    "17": "②",
+    "18": "⑤",
+    "19": "④",
+    "20": "②"
+  },
+  "explanation_source": "EBSi · 2013학년도 대학수학능력시험 언어 홀수형",
+  "explanation_count": 4
+}

@@ -1,0 +1,18 @@
+{
+  "start": 31,
+  "end": 36,
+  "instruction": "[31～36] 다음 글을 읽고 물음에 답하시오.",
+  "domain": "문학",
+  "section": "공통",
+  "question_count": 6,
+  "answers": {
+    "31": "⑤",
+    "32": "③",
+    "33": "④",
+    "34": "⑤",
+    "35": "③",
+    "36": "⑤"
+  },
+  "explanation_source": "EBSi · 2012학년도 대학수학능력시험 언어 홀수형",
+  "explanation_count": 6
+}

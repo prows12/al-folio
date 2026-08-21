@@ -1,0 +1,16 @@
+{
+  "start": 33,
+  "end": 36,
+  "instruction": "[33∼36] 다음글을읽고물음에답하시오.",
+  "domain": "기타",
+  "section": "공통",
+  "question_count": 4,
+  "answers": {
+    "33": "④",
+    "34": "③",
+    "35": "⑤",
+    "36": "①"
+  },
+  "explanation_count": 4,
+  "explanation_source": "savetest · 2004년 대학수학능력시험,수능 문제지,정답&해설,등급컷 | 시험지 저장 창고 / 2004년 대학수학능력시험,수능 국어 정답&amp;해설.pdf"
+}

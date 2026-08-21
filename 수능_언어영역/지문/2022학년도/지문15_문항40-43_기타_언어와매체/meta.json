@@ -1,0 +1,16 @@
+{
+  "start": 40,
+  "end": 43,
+  "instruction": "[40～43] 다음은 ‘지문 등 사전등록제’에 대한 신문 기사를 다루는 텔레비전 방송 프로그램의 일부이다. 물음에 답하시오.",
+  "domain": "기타",
+  "section": "언어와매체",
+  "question_count": 4,
+  "answers": {
+    "40": "④",
+    "41": "③",
+    "42": "④",
+    "43": "④"
+  },
+  "explanation_source": "EBSi · 2022학년도 대학수학능력시험 언어와 매체 홀수형",
+  "explanation_count": 4
+}

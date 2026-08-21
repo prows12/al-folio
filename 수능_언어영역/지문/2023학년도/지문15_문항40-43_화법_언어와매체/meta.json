@@ -1,0 +1,16 @@
+{
+  "start": 40,
+  "end": 43,
+  "instruction": "[40～43] (가)는 ○○군 공식 누리집 화면의 일부이고, (나)는 학생들의 온라인 화상 회의이다. 물음에 답하시오.",
+  "domain": "화법",
+  "section": "언어와매체",
+  "question_count": 4,
+  "answers": {
+    "40": "②",
+    "41": "①",
+    "42": "③",
+    "43": "⑤"
+  },
+  "explanation_source": "EBSi · 2023학년도 대학수학능력시험 언어와 매체 홀수형",
+  "explanation_count": 4
+}

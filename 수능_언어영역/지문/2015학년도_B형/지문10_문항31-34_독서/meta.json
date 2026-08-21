@@ -1,0 +1,16 @@
+{
+  "start": 31,
+  "end": 34,
+  "instruction": "[31～34] 다음 글을 읽고 물음에 답하시오.",
+  "domain": "독서",
+  "section": "공통",
+  "question_count": 4,
+  "answers": {
+    "31": "④",
+    "32": "⑤",
+    "33": "④",
+    "34": "②"
+  },
+  "explanation_source": "EBSi · 2015학년도 대학수학능력시험 국어B형 홀수형",
+  "explanation_count": 4
+}

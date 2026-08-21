@@ -1,0 +1,15 @@
+{
+  "start": 20,
+  "end": 22,
+  "instruction": "[20～22] 다음 글을 읽고 물음에 답하시오.",
+  "domain": "문학",
+  "section": "공통",
+  "question_count": 3,
+  "answers": {
+    "20": "④",
+    "21": "④",
+    "22": "⑤"
+  },
+  "explanation_source": "EBSi · 2018학년도 대학수학능력시험 국어 홀수형",
+  "explanation_count": 3
+}

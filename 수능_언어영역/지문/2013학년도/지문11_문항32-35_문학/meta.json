@@ -1,0 +1,16 @@
+{
+  "start": 32,
+  "end": 35,
+  "instruction": "[32～35] 다음 글을 읽고 물음에 답하시오.",
+  "domain": "문학",
+  "section": "공통",
+  "question_count": 4,
+  "answers": {
+    "32": "⑤",
+    "33": "③",
+    "34": "③",
+    "35": "①"
+  },
+  "explanation_source": "EBSi · 2013학년도 대학수학능력시험 언어 홀수형",
+  "explanation_count": 4
+}

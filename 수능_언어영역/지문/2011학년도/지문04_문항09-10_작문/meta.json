@@ -1,0 +1,13 @@
+{
+  "start": 9,
+  "end": 10,
+  "instruction": "[9～10] 다음은 ‘폐휴대전화 수거 운동’에 동참할 것을 권유하기 위해 쓴 글의 초고이다. 9번과 10번의 두 물음에 답하시오.",
+  "domain": "작문",
+  "section": "공통",
+  "question_count": 2,
+  "answers": {
+    "10": "⑤"
+  },
+  "explanation_source": "EBSi · 2011학년도 대학수학능력시험 언어 홀수형",
+  "explanation_count": 2
+}

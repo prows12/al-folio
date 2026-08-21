@@ -1,0 +1,16 @@
+{
+  "start": 14,
+  "end": 17,
+  "instruction": "[14～17] 다음 글을 읽고 물음에 답하시오.",
+  "domain": "독서",
+  "section": "공통",
+  "question_count": 4,
+  "answers": {
+    "14": "⑤",
+    "15": "①",
+    "16": "②",
+    "17": "③"
+  },
+  "explanation_source": "EBSi · 2026학년도 대학수학능력시험 화법과 작문 홀수형",
+  "explanation_count": 4
+}

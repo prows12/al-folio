@@ -1,0 +1,15 @@
+{
+  "start": 3,
+  "end": 5,
+  "instruction": "[3～5] (가)는 발표 준비 과정에서 학생들이 나눈 대화이고, (나)는 수업에서 발표한 내용이다. 물음에 답하시오.",
+  "domain": "화법",
+  "section": "공통",
+  "question_count": 3,
+  "answers": {
+    "3": "⑤",
+    "4": "③",
+    "5": "④"
+  },
+  "explanation_source": "EBSi · 2015학년도 대학수학능력시험 국어A형 홀수형",
+  "explanation_count": 3
+}

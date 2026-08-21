@@ -1,0 +1,14 @@
+{
+  "start": 9,
+  "end": 10,
+  "instruction": "[9~10] 다음은 신입생에게 기타 동아리 가입을 권유하는 글의 초고이다. 9번과 10번의 두 물음에 답하시오.",
+  "domain": "작문",
+  "section": "공통",
+  "question_count": 2,
+  "answers": {
+    "9": "③",
+    "10": "⑤"
+  },
+  "explanation_source": "EBSi · 2013학년도 대학수학능력시험 언어 홀수형",
+  "explanation_count": 2
+}

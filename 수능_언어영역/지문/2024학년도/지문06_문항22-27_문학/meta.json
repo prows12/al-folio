@@ -1,0 +1,18 @@
+{
+  "start": 22,
+  "end": 27,
+  "instruction": "[22～27] 다음 글을 읽고 물음에 답하시오.",
+  "domain": "문학",
+  "section": "공통",
+  "question_count": 6,
+  "answers": {
+    "22": "②",
+    "23": "①",
+    "24": "③",
+    "25": "③",
+    "26": "②",
+    "27": "⑤"
+  },
+  "explanation_source": "EBSi · 2024학년도 대학수학능력시험 화법과 작문 홀수형",
+  "explanation_count": 6
+}

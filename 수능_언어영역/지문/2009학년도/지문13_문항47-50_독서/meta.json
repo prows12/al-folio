@@ -1,0 +1,16 @@
+{
+  "start": 47,
+  "end": 50,
+  "instruction": "[47~50] 다음 글을 읽고 물음에 답하시오.",
+  "domain": "독서",
+  "section": "공통",
+  "question_count": 4,
+  "answers": {
+    "47": "②",
+    "48": "⑤",
+    "49": "①",
+    "50": "④"
+  },
+  "explanation_source": "EBSi · 2009학년도 대학수학능력시험 언어 홀수형",
+  "explanation_count": 4
+}

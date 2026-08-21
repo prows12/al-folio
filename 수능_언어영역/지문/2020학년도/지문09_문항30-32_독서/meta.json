@@ -1,0 +1,15 @@
+{
+  "start": 30,
+  "end": 32,
+  "instruction": "[30～32] 다음 글을 읽고 물음에 답하시오.",
+  "domain": "독서",
+  "section": "공통",
+  "question_count": 3,
+  "answers": {
+    "30": "①",
+    "31": "⑤",
+    "32": "⑤"
+  },
+  "explanation_source": "EBSi · 2020학년도 대학수학능력시험 국어 홀수형",
+  "explanation_count": 3
+}

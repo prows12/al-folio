@@ -1,0 +1,20 @@
+{
+  "start": 16,
+  "end": 23,
+  "instruction": "(개별 문항)",
+  "domain": "기타",
+  "section": "공통",
+  "question_count": 8,
+  "answers": {
+    "16": "②",
+    "17": "②",
+    "18": "④",
+    "19": "④",
+    "20": "③",
+    "21": "⑤",
+    "22": "②",
+    "23": "①"
+  },
+  "explanation_source": "EBSi · 2007학년도 대학수학능력시험 언어 홀수형",
+  "explanation_count": 8
+}

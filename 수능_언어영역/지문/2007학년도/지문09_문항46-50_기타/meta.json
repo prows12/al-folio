@@ -1,0 +1,17 @@
+{
+  "start": 46,
+  "end": 50,
+  "instruction": "(개별 문항)",
+  "domain": "기타",
+  "section": "공통",
+  "question_count": 5,
+  "answers": {
+    "46": "④",
+    "47": "②",
+    "48": "②",
+    "49": "④",
+    "50": "⑤"
+  },
+  "explanation_source": "EBSi · 2007학년도 대학수학능력시험 언어 홀수형",
+  "explanation_count": 5
+}

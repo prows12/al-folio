@@ -1,0 +1,18 @@
+{
+  "start": 4,
+  "end": 9,
+  "instruction": "[4～9] 다음 글을 읽고 물음에 답하시오.",
+  "domain": "독서",
+  "section": "공통",
+  "question_count": 6,
+  "answers": {
+    "4": "①",
+    "5": "③",
+    "6": "④",
+    "7": "③",
+    "8": "②",
+    "9": "③"
+  },
+  "explanation_count": 6,
+  "explanation_source": "EBSi · 2022학년도 대학수학능력시험 화법과 작문 홀수형"
+}

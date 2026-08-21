@@ -1,0 +1,15 @@
+{
+  "start": 32,
+  "end": 34,
+  "instruction": "[32～34] 다음 글을 읽고 물음에 답하시오.",
+  "domain": "문학",
+  "section": "공통",
+  "question_count": 3,
+  "answers": {
+    "32": "③",
+    "33": "⑤",
+    "34": "②"
+  },
+  "explanation_source": "EBSi · 2025학년도 대학수학능력시험 화법과 작문 홀수형",
+  "explanation_count": 3
+}

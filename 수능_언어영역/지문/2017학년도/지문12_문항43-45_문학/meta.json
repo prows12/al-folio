@@ -1,0 +1,15 @@
+{
+  "start": 43,
+  "end": 45,
+  "instruction": "[43～45] 다음 글을 읽고 물음에 답하시오.",
+  "domain": "문학",
+  "section": "공통",
+  "question_count": 3,
+  "answers": {
+    "43": "③",
+    "44": "⑤",
+    "45": "④"
+  },
+  "explanation_source": "EBSi · 2017학년도 대학수학능력시험 국어 홀수형",
+  "explanation_count": 3
+}

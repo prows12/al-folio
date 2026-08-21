@@ -1,0 +1,14 @@
+{
+  "start": 14,
+  "end": 15,
+  "instruction": "(개별 문항)",
+  "domain": "기타",
+  "section": "공통",
+  "question_count": 2,
+  "answers": {
+    "14": "③",
+    "15": "⑤"
+  },
+  "explanation_source": "EBSi · 2019학년도 대학수학능력시험 국어 홀수형",
+  "explanation_count": 2
+}

@@ -1,0 +1,17 @@
+{
+  "start": 43,
+  "end": 47,
+  "instruction": "[43∼47] 다음글을읽고물음에답하시오.",
+  "domain": "문학",
+  "section": "공통",
+  "question_count": 5,
+  "answers": {
+    "43": "②",
+    "44": "③",
+    "45": "③",
+    "46": "②",
+    "47": "②"
+  },
+  "explanation_count": 5,
+  "explanation_source": "savetest · 2003년 대학수학능력시험,수능 문제지,정답&해설,시험지 | 시험지 저장 창고 / 2003년 대학수학능력시험,수능 국어 정답&amp;해설.pdf"
+}

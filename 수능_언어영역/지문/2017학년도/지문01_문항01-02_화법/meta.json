@@ -1,0 +1,14 @@
+{
+  "start": 1,
+  "end": 2,
+  "instruction": "[1～2] 다음은 학생의 발표이다. 물음에 답하시오.",
+  "domain": "화법",
+  "section": "공통",
+  "question_count": 2,
+  "answers": {
+    "1": "②",
+    "2": "④"
+  },
+  "explanation_source": "EBSi · 2017학년도 대학수학능력시험 국어 홀수형",
+  "explanation_count": 2
+}

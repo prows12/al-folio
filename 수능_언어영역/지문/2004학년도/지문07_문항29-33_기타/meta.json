@@ -1,0 +1,17 @@
+{
+  "start": 29,
+  "end": 33,
+  "instruction": "[29∼33] 다음글을읽고물음에답하시오.",
+  "domain": "기타",
+  "section": "공통",
+  "question_count": 5,
+  "answers": {
+    "29": "⑤",
+    "30": "②",
+    "31": "②",
+    "32": "①",
+    "33": "⑤"
+  },
+  "explanation_count": 5,
+  "explanation_source": "savetest · 2003년 대학수학능력시험,수능 문제지,정답&해설,시험지 | 시험지 저장 창고 / 2003년 대학수학능력시험,수능 국어 정답&amp;해설.pdf"
+}

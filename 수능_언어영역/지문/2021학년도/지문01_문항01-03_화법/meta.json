@@ -1,0 +1,15 @@
+{
+  "start": 1,
+  "end": 3,
+  "instruction": "[1～3] 다음은 학생의 발표이다. 물음에 답하시오.",
+  "domain": "화법",
+  "section": "공통",
+  "question_count": 3,
+  "answers": {
+    "1": "②",
+    "2": "④",
+    "3": "①"
+  },
+  "explanation_source": "EBSi · 2021학년도 대학수학능력시험_12.3 시행 국어 홀수형",
+  "explanation_count": 3
+}

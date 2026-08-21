@@ -1,0 +1,17 @@
+{
+  "start": 11,
+  "end": 15,
+  "instruction": "(개별 문항)",
+  "domain": "문법",
+  "section": "공통",
+  "question_count": 5,
+  "answers": {
+    "12": "③",
+    "13": "④",
+    "14": "②",
+    "15": "②",
+    "11": "③"
+  },
+  "explanation_source": "EBSi · 2016학년도 대학수학능력시험 국어A형 홀수형",
+  "explanation_count": 5
+}

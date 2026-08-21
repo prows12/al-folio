@@ -1,0 +1,16 @@
+{
+  "start": 22,
+  "end": 25,
+  "instruction": "[22～25] 다음 글을 읽고 물음에 답하시오.",
+  "domain": "독서",
+  "section": "공통",
+  "question_count": 4,
+  "answers": {
+    "22": "②",
+    "23": "①",
+    "24": "①",
+    "25": "④"
+  },
+  "explanation_source": "EBSi · 2021학년도 대학수학능력시험_12.3 시행 국어 홀수형",
+  "explanation_count": 4
+}

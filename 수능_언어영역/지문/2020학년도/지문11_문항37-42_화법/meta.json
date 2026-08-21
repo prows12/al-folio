@@ -1,0 +1,18 @@
+{
+  "start": 37,
+  "end": 42,
+  "instruction": "[37～42] 다음 글을 읽고 물음에 답하시오.",
+  "domain": "화법",
+  "section": "공통",
+  "question_count": 6,
+  "answers": {
+    "37": "①",
+    "38": "③",
+    "39": "④",
+    "40": "⑤",
+    "41": "⑤",
+    "42": "③"
+  },
+  "explanation_source": "EBSi · 2020학년도 대학수학능력시험 국어 홀수형",
+  "explanation_count": 6
+}

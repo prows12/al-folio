@@ -1,0 +1,14 @@
+{
+  "start": 4,
+  "end": 5,
+  "instruction": "[4～5] 들려주는 내용을 잘 듣고 4번과 5번의 두 물음에 답하시오.",
+  "domain": "기타",
+  "section": "공통",
+  "question_count": 2,
+  "answers": {
+    "4": "③",
+    "5": "①"
+  },
+  "explanation_source": "EBSi · 2013학년도 대학수학능력시험 언어 홀수형",
+  "explanation_count": 2
+}

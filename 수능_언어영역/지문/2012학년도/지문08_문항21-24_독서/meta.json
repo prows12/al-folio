@@ -1,0 +1,16 @@
+{
+  "start": 21,
+  "end": 24,
+  "instruction": "[21～24] 다음 글을 읽고 물음에 답하시오.",
+  "domain": "독서",
+  "section": "공통",
+  "question_count": 4,
+  "answers": {
+    "21": "③",
+    "22": "⑤",
+    "23": "③",
+    "24": "②"
+  },
+  "explanation_source": "EBSi · 2012학년도 대학수학능력시험 언어 홀수형",
+  "explanation_count": 4
+}

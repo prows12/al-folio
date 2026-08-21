@@ -1,0 +1,16 @@
+{
+  "start": 48,
+  "end": 51,
+  "instruction": "[48∼51] 다음글을읽고물음에답하시오.",
+  "domain": "화법",
+  "section": "공통",
+  "question_count": 4,
+  "answers": {
+    "48": "⑤",
+    "49": "③",
+    "50": "④",
+    "51": "③"
+  },
+  "explanation_count": 4,
+  "explanation_source": "savetest · 2003년 대학수학능력시험,수능 문제지,정답&해설,시험지 | 시험지 저장 창고 / 2003년 대학수학능력시험,수능 국어 정답&amp;해설.pdf"
+}

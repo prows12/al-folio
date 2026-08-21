@@ -1,0 +1,15 @@
+{
+  "start": 24,
+  "end": 26,
+  "instruction": "[24～26] 다음 글을 읽고 물음에 답하시오.",
+  "domain": "독서",
+  "section": "공통",
+  "question_count": 3,
+  "answers": {
+    "24": "①",
+    "25": "③",
+    "26": "⑤"
+  },
+  "explanation_source": "EBSi · 2010학년도 대학수학능력시험 언어 홀수형",
+  "explanation_count": 3
+}

@@ -1,0 +1,16 @@
+{
+  "start": 24,
+  "end": 27,
+  "instruction": "[24~27] 다음 글을 읽고 물음에 답하시오.",
+  "domain": "독서",
+  "section": "공통",
+  "question_count": 3,
+  "answers": {
+    "24": "⑤",
+    "26": "①",
+    "27": "②",
+    "25": "⑤"
+  },
+  "explanation_source": "EBSi · 2014학년도 대학수학능력시험 국어A형 홀수형",
+  "explanation_count": 4
+}

@@ -1,0 +1,18 @@
+{
+  "start": 13,
+  "end": 18,
+  "instruction": "[13~18] 다음 글을 읽고 물음에 답하시오.",
+  "domain": "문학",
+  "section": "공통",
+  "question_count": 6,
+  "answers": {
+    "13": "⑤",
+    "14": "③",
+    "15": "①",
+    "16": "②",
+    "17": "②",
+    "18": "③"
+  },
+  "explanation_source": "EBSi · 2008학년도 대학수학능력시험 언어 홀수형",
+  "explanation_count": 6
+}

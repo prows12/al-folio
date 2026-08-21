@@ -1,0 +1,18 @@
+{
+  "start": 32,
+  "end": 37,
+  "instruction": "[32～37] 다음 글을 읽고 물음에 답하시오.",
+  "domain": "문학",
+  "section": "공통",
+  "question_count": 6,
+  "answers": {
+    "32": "③",
+    "33": "②",
+    "34": "⑤",
+    "36": "①",
+    "35": "②",
+    "37": "②"
+  },
+  "explanation_source": "EBSi · 2010학년도 대학수학능력시험 언어 홀수형",
+  "explanation_count": 6
+}
