@@ -5,5 +5,15 @@
   "domain": "독서",
   "section": "공통",
   "question_count": 7,
-  "answers": {}
+  "answers": {
+    "24": "④",
+    "25": "③",
+    "26": "④",
+    "27": "①",
+    "28": "⑤",
+    "29": "⑤",
+    "30": "②"
+  },
+  "explanation_count": 7,
+  "explanation_source": "savetest · 2005년 대학수학능력시험 수능 문제지, 시험지, 해설 | 시험지 저장 창고 / 2005년 11월 고3 수능 언어해설지.hwp"
 }

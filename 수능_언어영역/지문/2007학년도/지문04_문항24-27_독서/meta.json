@@ -5,5 +5,12 @@
   "domain": "독서",
   "section": "공통",
   "question_count": 4,
-  "answers": {}
+  "answers": {
+    "24": "①",
+    "25": "④",
+    "26": "①",
+    "27": "①"
+  },
+  "explanation_source": "EBSi · 2007학년도 대학수학능력시험 언어 홀수형",
+  "explanation_count": 4
 }

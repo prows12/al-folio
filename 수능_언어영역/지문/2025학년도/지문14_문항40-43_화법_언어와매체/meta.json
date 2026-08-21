@@ -5,5 +5,12 @@
   "domain": "화법",
   "section": "언어와매체",
   "question_count": 4,
-  "answers": {}
+  "answers": {
+    "40": "④",
+    "41": "③",
+    "42": "⑤",
+    "43": "②"
+  },
+  "explanation_source": "EBSi · 2025학년도 대학수학능력시험 언어와 매체 홀수형",
+  "explanation_count": 4
 }

@@ -5,5 +5,13 @@
   "domain": "기타",
   "section": "공통",
   "question_count": 5,
-  "answers": {}
+  "answers": {
+    "28": "⑤",
+    "29": "①",
+    "30": "①",
+    "31": "②",
+    "32": "②"
+  },
+  "explanation_count": 5,
+  "explanation_source": "savetest · 2004년 대학수학능력시험,수능 문제지,정답&해설,등급컷 | 시험지 저장 창고 / 2004년 대학수학능력시험,수능 국어 정답&amp;해설.pdf"
 }

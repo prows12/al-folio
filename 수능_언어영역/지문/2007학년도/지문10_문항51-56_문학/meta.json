@@ -5,5 +5,14 @@
   "domain": "문학",
   "section": "공통",
   "question_count": 4,
-  "answers": {}
+  "answers": {
+    "51": "②",
+    "52": "①",
+    "53": "④",
+    "54": "⑤",
+    "55": "④",
+    "56": "③"
+  },
+  "explanation_source": "EBSi · 2007학년도 대학수학능력시험 언어 홀수형",
+  "explanation_count": 6
 }

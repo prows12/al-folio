@@ -5,5 +5,11 @@
   "domain": "듣기",
   "section": "공통",
   "question_count": 3,
-  "answers": {}
+  "answers": {
+    "1": "⑤",
+    "2": "⑤",
+    "3": "①"
+  },
+  "explanation_source": "EBSi · 2008학년도 대학수학능력시험 언어 홀수형",
+  "explanation_count": 3
 }

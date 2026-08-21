@@ -5,5 +5,12 @@
   "domain": "문학",
   "section": "공통",
   "question_count": 4,
-  "answers": {}
+  "answers": {
+    "42": "②",
+    "43": "⑤",
+    "44": "④",
+    "45": "⑤"
+  },
+  "explanation_source": "EBSi · 2010학년도 대학수학능력시험 언어 홀수형",
+  "explanation_count": 4
 }

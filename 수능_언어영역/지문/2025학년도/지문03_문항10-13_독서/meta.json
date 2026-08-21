@@ -5,5 +5,12 @@
   "domain": "독서",
   "section": "공통",
   "question_count": 4,
-  "answers": {}
+  "answers": {
+    "10": "③",
+    "11": "①",
+    "12": "⑤",
+    "13": "③"
+  },
+  "explanation_source": "EBSi · 2025학년도 대학수학능력시험 화법과 작문 홀수형",
+  "explanation_count": 4
 }

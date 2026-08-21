@@ -5,5 +5,15 @@
   "domain": "화법",
   "section": "공통",
   "question_count": 7,
-  "answers": {}
+  "answers": {
+    "7": "④",
+    "8": "④",
+    "9": "⑤",
+    "10": "③",
+    "12": "④",
+    "6": "②",
+    "11": "③"
+  },
+  "explanation_source": "EBSi · 2010학년도 대학수학능력시험 언어 홀수형",
+  "explanation_count": 7
 }

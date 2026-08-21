@@ -5,5 +5,13 @@
   "domain": "듣기",
   "section": "공통",
   "question_count": 10,
-  "answers": {}
+  "answers": {
+    "5": "④",
+    "6": "②",
+    "7": "③",
+    "8": "④",
+    "9": "②"
+  },
+  "explanation_count": 10,
+  "explanation_source": "savetest · 2005년 대학수학능력시험 수능 문제지, 시험지, 해설 | 시험지 저장 창고 / 2005년 11월 고3 수능 언어해설지.hwp"
 }

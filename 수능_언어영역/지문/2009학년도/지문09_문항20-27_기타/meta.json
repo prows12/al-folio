@@ -5,5 +5,16 @@
   "domain": "기타",
   "section": "공통",
   "question_count": 8,
-  "answers": {}
+  "answers": {
+    "20": "③",
+    "21": "②",
+    "22": "②",
+    "23": "③",
+    "24": "⑤",
+    "25": "④",
+    "26": "④",
+    "27": "②"
+  },
+  "explanation_source": "EBSi · 2009학년도 대학수학능력시험 언어 홀수형",
+  "explanation_count": 8
 }

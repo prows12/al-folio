@@ -5,5 +5,18 @@
   "domain": "듣기",
   "section": "공통",
   "question_count": 8,
-  "answers": {}
+  "answers": {
+    "1": "②",
+    "2": "⑤",
+    "3": "②",
+    "4": "④",
+    "5": "④",
+    "6": "①",
+    "7": "②",
+    "8": "③",
+    "9": "③",
+    "10": "④"
+  },
+  "explanation_source": "EBSi · 2007학년도 대학수학능력시험 언어 홀수형",
+  "explanation_count": 10
 }

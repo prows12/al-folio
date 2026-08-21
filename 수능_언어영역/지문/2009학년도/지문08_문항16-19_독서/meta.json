@@ -5,5 +5,12 @@
   "domain": "독서",
   "section": "공통",
   "question_count": 4,
-  "answers": {}
+  "answers": {
+    "16": "③",
+    "17": "①",
+    "18": "②",
+    "19": "①"
+  },
+  "explanation_source": "EBSi · 2009학년도 대학수학능력시험 언어 홀수형",
+  "explanation_count": 4
 }

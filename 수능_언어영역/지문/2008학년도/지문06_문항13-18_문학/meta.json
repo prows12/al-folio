@@ -5,5 +5,14 @@
   "domain": "문학",
   "section": "공통",
   "question_count": 6,
-  "answers": {}
+  "answers": {
+    "13": "⑤",
+    "14": "③",
+    "15": "①",
+    "16": "②",
+    "17": "②",
+    "18": "③"
+  },
+  "explanation_source": "EBSi · 2008학년도 대학수학능력시험 언어 홀수형",
+  "explanation_count": 6
 }

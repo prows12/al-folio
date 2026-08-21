@@ -5,5 +5,17 @@
   "domain": "듣기",
   "section": "공통",
   "question_count": 3,
-  "answers": {}
+  "answers": {
+    "1": "⑤",
+    "2": "①",
+    "3": "⑤",
+    "4": "③",
+    "5": "④",
+    "6": "③",
+    "7": "①",
+    "8": "④",
+    "9": "④"
+  },
+  "explanation_source": "EBSi · 2009학년도 대학수학능력시험 언어 홀수형",
+  "explanation_count": 9
 }

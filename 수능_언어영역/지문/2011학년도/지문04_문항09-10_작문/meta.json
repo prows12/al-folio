@@ -5,5 +5,9 @@
   "domain": "작문",
   "section": "공통",
   "question_count": 2,
-  "answers": {}
+  "answers": {
+    "10": "⑤"
+  },
+  "explanation_source": "EBSi · 2011학년도 대학수학능력시험 언어 홀수형",
+  "explanation_count": 2
 }

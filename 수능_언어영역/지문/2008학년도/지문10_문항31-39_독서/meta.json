@@ -5,5 +5,17 @@
   "domain": "독서",
   "section": "공통",
   "question_count": 3,
-  "answers": {}
+  "answers": {
+    "31": "①",
+    "32": "③",
+    "33": "①",
+    "34": "①",
+    "35": "③",
+    "36": "④",
+    "37": "③",
+    "38": "⑤",
+    "39": "③"
+  },
+  "explanation_source": "EBSi · 2008학년도 대학수학능력시험 언어 홀수형",
+  "explanation_count": 9
 }
