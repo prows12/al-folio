@@ -1,0 +1,13 @@
+{
+  "start": 20,
+  "end": 22,
+  "instruction": "[20～22] 다음 글을 읽고 물음에 답하시오.",
+  "domain": "문학",
+  "section": "공통",
+  "question_count": 3,
+  "answers": {
+    "20": "③",
+    "21": "④",
+    "22": "⑤"
+  }
+}

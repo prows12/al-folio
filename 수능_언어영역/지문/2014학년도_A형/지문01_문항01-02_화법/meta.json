@@ -1,0 +1,12 @@
+{
+  "start": 1,
+  "end": 2,
+  "instruction": "[1~2] 다음은 친구 간의 대화의 일부이다. 물음에 답하시오.",
+  "domain": "화법",
+  "section": "공통",
+  "question_count": 2,
+  "answers": {
+    "1": "④",
+    "2": "②"
+  }
+}

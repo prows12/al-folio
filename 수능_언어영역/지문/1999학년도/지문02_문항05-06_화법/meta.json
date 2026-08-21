@@ -1,0 +1,9 @@
+{
+  "start": 5,
+  "end": 6,
+  "instruction": "[5-6] 방송 토론 내용을 잘 듣고, 5번과 6번의 두 물음에 답하",
+  "domain": "화법",
+  "section": "공통",
+  "question_count": 2,
+  "answers": {}
+}

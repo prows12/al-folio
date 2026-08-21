@@ -1,0 +1,12 @@
+{
+  "start": 29,
+  "end": 30,
+  "instruction": "[29～30] 다음 글을 읽고 물음에 답하시오.",
+  "domain": "독서",
+  "section": "공통",
+  "question_count": 2,
+  "answers": {
+    "29": "⑤",
+    "30": "②"
+  }
+}

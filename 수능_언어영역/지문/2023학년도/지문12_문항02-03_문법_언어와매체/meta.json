@@ -1,0 +1,12 @@
+{
+  "start": 2,
+  "end": 3,
+  "instruction": "(개별 문항)",
+  "domain": "문법",
+  "section": "언어와매체",
+  "question_count": 2,
+  "answers": {
+    "2": "⑤",
+    "3": "①"
+  }
+}

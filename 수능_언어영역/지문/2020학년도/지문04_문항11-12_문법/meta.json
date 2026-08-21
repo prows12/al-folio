@@ -1,0 +1,12 @@
+{
+  "start": 11,
+  "end": 12,
+  "instruction": "[11～12] 다음 글을 읽고 물음에 답하시오.",
+  "domain": "문법",
+  "section": "공통",
+  "question_count": 2,
+  "answers": {
+    "11": "⑤",
+    "12": "②"
+  }
+}

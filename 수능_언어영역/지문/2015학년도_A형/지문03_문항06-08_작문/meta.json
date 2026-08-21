@@ -1,0 +1,13 @@
+{
+  "start": 6,
+  "end": 8,
+  "instruction": "[6～8] 다음을 읽고 물음에 답하시오.",
+  "domain": "작문",
+  "section": "공통",
+  "question_count": 3,
+  "answers": {
+    "6": "①",
+    "7": "②",
+    "8": "③"
+  }
+}

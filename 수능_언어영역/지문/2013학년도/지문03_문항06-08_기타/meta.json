@@ -1,0 +1,13 @@
+{
+  "start": 6,
+  "end": 8,
+  "instruction": "(개별 문항)",
+  "domain": "기타",
+  "section": "공통",
+  "question_count": 3,
+  "answers": {
+    "6": "⑤",
+    "7": "④",
+    "8": "②"
+  }
+}

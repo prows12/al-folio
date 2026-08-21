@@ -1,0 +1,9 @@
+{
+  "start": 5,
+  "end": 6,
+  "instruction": "[5∼6] 들려주는내용을잘듣고, 5번과6번의두물음에답하시오.",
+  "domain": "기타",
+  "section": "공통",
+  "question_count": 2,
+  "answers": {}
+}

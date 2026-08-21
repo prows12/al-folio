@@ -1,0 +1,13 @@
+{
+  "start": 3,
+  "end": 5,
+  "instruction": "[3～5] 다음은 토론의 일부이다. 물음에 답하시오.",
+  "domain": "화법",
+  "section": "공통",
+  "question_count": 3,
+  "answers": {
+    "3": "①",
+    "4": "⑤",
+    "5": "③"
+  }
+}

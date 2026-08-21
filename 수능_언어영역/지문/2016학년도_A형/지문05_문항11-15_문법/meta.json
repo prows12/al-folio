@@ -1,0 +1,14 @@
+{
+  "start": 11,
+  "end": 15,
+  "instruction": "(개별 문항)",
+  "domain": "문법",
+  "section": "공통",
+  "question_count": 5,
+  "answers": {
+    "12": "③",
+    "13": "④",
+    "14": "②",
+    "15": "②"
+  }
+}

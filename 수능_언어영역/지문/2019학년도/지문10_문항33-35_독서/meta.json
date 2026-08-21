@@ -1,0 +1,13 @@
+{
+  "start": 33,
+  "end": 35,
+  "instruction": "[33～35] 다음 글을 읽고 물음에 답하시오.",
+  "domain": "독서",
+  "section": "공통",
+  "question_count": 3,
+  "answers": {
+    "33": "①",
+    "34": "④",
+    "35": "③"
+  }
+}
